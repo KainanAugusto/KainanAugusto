@@ -92,10 +92,14 @@ def header():
     <text class="mono" x="0" y="4.6" font-size="13" fill="{TEXT}" text-anchor="middle">{escape(label)}</text>
   </g>"""
 
-    ring2 = [("Java", 0), ("TypeScript", 8), ("React", 16)]
-    ring3 = [("Quarkus", 0), ("Node.js", 9), ("PostgreSQL", 18), ("LLM APIs", 27)]
-    nodes = "\n".join(orbit_node(l, 112, 24, o) for l, o in ring2)
-    nodes += "\n" + "\n".join(orbit_node(l, 162, 36, o) for l, o in ring3)
+    # Both rings share one period, so nodes keep fixed relative angles and never collide:
+    # inner ring at 0/90/180/270 degrees, outer ring offset by 45 degrees.
+    period = 36
+    at = lambda deg: period * deg / 360
+    ring2 = [("Java", at(0)), ("TypeScript", at(90)), ("React", at(180)), ("Node.js", at(270))]
+    ring3 = [("Quarkus", at(45)), ("PostgreSQL", at(135)), ("LLM APIs", at(225)), ("Spring Boot", at(315))]
+    nodes = "\n".join(orbit_node(l, 112, period, o) for l, o in ring2)
+    nodes += "\n" + "\n".join(orbit_node(l, 162, period, o) for l, o in ring3)
 
     blips = [(62, -40, 0), (-90, 70, 1.3), (128, 64, 2.1), (-40, -128, 2.9), (30, 96, 3.5)]
     blip_svg = "\n".join(
