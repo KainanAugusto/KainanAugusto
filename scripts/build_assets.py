@@ -267,7 +267,61 @@ PROJECTS = [
      ["Digital operational checklists for shifts", "that still run on paper today."],
      ["Offline-first PWA: IndexedDB queue with", "idempotent sync, no duplicates on retry."],
      ["Next.js", "NestJS", "PostgreSQL", "IndexedDB"], motif_checklist),
+    ("fominha", "PRODUCT · LIVE IN PRODUCTION", "Fominha",
+     ["Installable web app for amateur sports groups:", "RSVP with waitlist, balanced teams, fee split."],
+     ["Real-time via Postgres LISTEN/NOTIFY, push,", "passkeys; Vitest and Playwright suites."],
+     ["Next.js", "PostgreSQL", "Drizzle", "Playwright"], lambda: motif_ball()),
+    ("cobrazap", "JAVA · FINTECH", "CobraZap",
+     ["Recurring billing for small businesses:", "Pix QR codes and WhatsApp reminders."],
+     ["Quarkus on Java 21: idempotent charge", "engine, rotating JWT, idempotent webhooks."],
+     ["Java 21", "Quarkus", "PostgreSQL", "Redis"], lambda: motif_chat()),
+    ("price-flyers", "AI · MULTIMODAL LLM", "Price Flyers",
+     ["Extracts offers from supermarket flyers", "with a single multimodal Gemini call."],
+     ["Zod-validated output plus human review:", "the AI never publishes a price on its own."],
+     ["Gemini", "NestJS", "Next.js", "Zod"], lambda: motif_scan()),
 ]
+
+
+def motif_ball():
+    return f"""<g>
+  <path d="M440 120H580" stroke="{MINT}" stroke-opacity=".35"/>
+  <path d="M510 120V64" stroke="{SOFT}" stroke-opacity=".6" stroke-width="2"/>
+  <rect x="498" y="62" width="24" height="22" fill="none" stroke="{SOFT}" stroke-opacity=".35" stroke-dasharray="3 3"/>
+  <path d="M448 116 Q510 0 572 116" fill="none" stroke="{MINT}" stroke-opacity=".25" stroke-dasharray="4 6"/>
+  <circle r="8" fill="{WARM}">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M448 112 Q510 -4 572 112 Q510 -4 448 112" keyTimes="0;0.5;1" keyPoints="0;0.5;1" calcMode="linear"/>
+  </circle>
+  <text class="mono" x="580" y="40" font-size="13" fill="{MINT}" text-anchor="end">12/12 ✓</text></g>"""
+
+
+def motif_chat():
+    return f"""<g>
+  <g style="animation:pop 4s ease-in-out infinite">
+    <rect x="430" y="30" width="118" height="30" rx="12" fill="{PANEL}" stroke="{MINT}" stroke-opacity=".5"/>
+    <text class="mono" x="489" y="50" font-size="12.5" fill="{SOFT}" text-anchor="middle">R$ 120 · due</text>
+  </g>
+  <g style="animation:pop 4s ease-in-out 1.2s infinite">
+    <rect x="462" y="72" width="118" height="30" rx="12" fill="#12312a" stroke="{MINT}"/>
+    <text class="mono" x="521" y="92" font-size="12.5" fill="{MINT}" text-anchor="middle">Pix paid ✓</text>
+  </g>
+  <g transform="translate(560,126)"><rect x="-9" y="-9" width="18" height="18" transform="rotate(45)" fill="none" stroke="{WARM}" stroke-width="2">
+    <animateTransform attributeName="transform" type="rotate" values="45;135;45" dur="4s" repeatCount="indefinite"/></rect></g>
+  <style>@keyframes pop{{0%,100%{{opacity:.25}}15%,70%{{opacity:1}}}}</style></g>"""
+
+
+def motif_scan():
+    return f"""<g>
+  <rect x="462" y="22" width="84" height="104" rx="6" fill="{PANEL}" stroke="{MINT}" stroke-opacity=".5"/>
+  <rect x="472" y="34" width="30" height="22" rx="3" fill="{SOFT}" fill-opacity=".18"/>
+  <rect x="508" y="34" width="28" height="22" rx="3" fill="{SOFT}" fill-opacity=".18"/>
+  <rect x="472" y="64" width="64" height="8" rx="3" fill="{SOFT}" fill-opacity=".18"/>
+  <rect x="472" y="80" width="44" height="8" rx="3" fill="{SOFT}" fill-opacity=".18"/>
+  <rect x="472" y="96" width="56" height="8" rx="3" fill="{SOFT}" fill-opacity=".18"/>
+  <rect x="460" y="22" width="88" height="3" fill="{MINT}" fill-opacity=".85">
+    <animate attributeName="y" values="22;123;22" dur="3s" repeatCount="indefinite"/></rect>
+  <text class="mono" x="580" y="48" font-size="12" fill="{WARM}" text-anchor="end" style="animation:pop 3s ease-in-out infinite">{{ }}</text>
+  <text class="mono" x="580" y="118" font-size="12" fill="{MINT}" text-anchor="end">8/8</text>
+  <style>@keyframes pop{{0%,100%{{opacity:.2}}50%{{opacity:1}}}}</style></g>"""
 
 
 def project_card(slug, label, title, lines, proof, chips, motif):

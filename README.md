@@ -8,15 +8,25 @@
   <a href="mailto:kbradachi@gmail.com"><b>Email</b></a>
 </p>
 
-I'm a **Full Stack Engineer** with 4+ years shipping production web platforms end to end: **Java/Quarkus** and **Node.js** backends, **React/Next.js** frontends, **PostgreSQL**, Docker and CI/CD. Today I build an in-house ERP and customer-facing apps for an internet service provider. Before that, I worked remotely with a U.S.-based team. I also build **LLM pipelines** that return typed, evidence-grounded output instead of free text.
+I'm a **Full Stack Engineer** with 4+ years shipping production web platforms end to end: **Java/Quarkus** and **Node.js** backends, **React/Next.js** frontends, **PostgreSQL**, Docker and CI/CD. Today I build an in-house ERP and customer-facing apps for an internet service provider. Before that, I worked remotely with a U.S.-based team. I also ship my own products, one of them live in production, and build **LLM pipelines** that return typed, validated output instead of free text.
 
 ## Featured work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kainan.site/projects/spacek"><img src="./assets/projects/spacek.svg" alt="SpaceK: space-launch analytics with a resumable, idempotent backfill and an auditable request ledger. Next.js, NestJS, PostgreSQL, D3." width="100%"></a>
-      <p align="center"><a href="https://kainan.site/portfolio/spacek/">Live demo</a> · <a href="https://kainan.site/projects/spacek">Case study</a> · <a href="https://github.com/KainanAugusto/SpaceK">Code</a></p>
+      <a href="https://fominha.kainan.site"><img src="./assets/projects/fominha.svg" alt="Fominha: installable web app for amateur sports groups, live in production. Real-time via Postgres LISTEN/NOTIFY, web push, passkeys, Vitest and Playwright. Next.js, PostgreSQL, Drizzle." width="100%"></a>
+      <p align="center"><a href="https://fominha.kainan.site">Live app</a> · <sub>source private (commercial product)</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KainanAugusto/cobrazap"><img src="./assets/projects/cobrazap.svg" alt="CobraZap: recurring billing with Pix and WhatsApp reminders. Quarkus on Java 21, PostgreSQL, Redis, idempotent charge engine and webhooks." width="100%"></a>
+      <p align="center"><a href="https://github.com/KainanAugusto/cobrazap">Code &amp; docs</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KainanAugusto/price-flyers"><img src="./assets/projects/price-flyers.svg" alt="Price Flyers: extracts supermarket offers with a single multimodal Gemini call, Zod-validated output and human review before publishing. NestJS, Next.js." width="100%"></a>
+      <p align="center"><a href="https://github.com/KainanAugusto/price-flyers">Code &amp; architecture</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KainanAugusto/lh-ai-fs"><img src="./assets/projects/bs-detector.svg" alt="BS Detector: multi-agent LLM pipeline with typed Pydantic contracts and a deterministic fallback. Python, FastAPI, OpenAI." width="100%"></a>
@@ -25,17 +35,17 @@ I'm a **Full Stack Engineer** with 4+ years shipping production web platforms en
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kainan.site/projects/filmetriks"><img src="./assets/projects/filmetriks.svg" alt="Filmetriks: movie discovery with Bayesian-corrected scores and explainable similarity. Next.js, NestJS, TypeScript, Zod." width="100%"></a>
-      <p align="center"><a href="https://kainan.site/portfolio/filmetriks/">Live demo</a> · <a href="https://kainan.site/projects/filmetriks">Case study</a> · <a href="https://github.com/KainanAugusto/Filmetriks">Code</a></p>
+      <a href="https://kainan.site/projects/spacek"><img src="./assets/projects/spacek.svg" alt="SpaceK: space-launch analytics with a resumable, idempotent backfill and an auditable request ledger. Next.js, NestJS, PostgreSQL, D3." width="100%"></a>
+      <p align="center"><a href="https://kainan.site/portfolio/spacek/">Live demo</a> · <a href="https://kainan.site/projects/spacek">Case study</a> · <a href="https://github.com/KainanAugusto/SpaceK">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kainan.site/projects/opschecklist"><img src="./assets/projects/opschecklist.svg" alt="OpsChecklist: offline-first PWA with an IndexedDB queue and idempotent sync. Next.js, NestJS, PostgreSQL." width="100%"></a>
-      <p align="center"><a href="https://kainan.site/portfolio/opschecklist/">Live demo</a> · <a href="https://kainan.site/projects/opschecklist">Case study</a> · <a href="https://github.com/KainanAugusto/opschecklist">Code</a></p>
+      <a href="https://kainan.site/projects/filmetriks"><img src="./assets/projects/filmetriks.svg" alt="Filmetriks: movie discovery with Bayesian-corrected scores and explainable similarity. Next.js, NestJS, TypeScript, Zod." width="100%"></a>
+      <p align="center"><a href="https://kainan.site/portfolio/filmetriks/">Live demo</a> · <a href="https://kainan.site/projects/filmetriks">Case study</a> · <a href="https://github.com/KainanAugusto/Filmetriks">Code</a></p>
     </td>
   </tr>
 </table>
 
-More on [kainan.site](https://kainan.site): Tech Radar (open-source growth scoring), Rota Cultural, DexLab and a React Native app.
+Also public: [**OpsChecklist**](https://github.com/KainanAugusto/opschecklist) (offline-first PWA with idempotent sync) and [**Tech Radar**](https://github.com/KainanAugusto/tech-radar) (open-source growth scoring, 147 tests). More demos on [kainan.site](https://kainan.site).
 
 ## How I build
 
@@ -43,6 +53,7 @@ More on [kainan.site](https://kainan.site): Tech Radar (open-source growth scori
 - **Constraints should be visible, not hidden.** When an upstream API allows 15 requests an hour, the budget lives in a persisted ledger and is exposed in the API, not in an in-memory counter that resets on deploy.
 - **Absent data never renders as zero.** `null` hides; `0` asserts.
 - **LLMs return contracts, not prose.** Agents exchange typed objects, every claim is grounded in a quote, and a deterministic fallback covers model failures.
+- **A human approves what the model proposes.** Extracted prices are reviewed against the source before they are published.
 - **Retries must be safe.** Backfills resume at the same offset, and offline sync is idempotent, so running it twice changes nothing.
 - **Decisions are written down.** Architecture decision records (ADRs) note the trade-off and the metric that would make me revisit it.
 
