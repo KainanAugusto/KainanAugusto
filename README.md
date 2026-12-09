@@ -36,7 +36,7 @@ I'm a **Full Stack Engineer** with 4+ years shipping production web platforms en
   <tr>
     <td width="50%" valign="top">
       <a href="https://kainan.site/projects/spacek"><img src="./assets/projects/spacek.svg" alt="SpaceK: space-launch analytics with a resumable, idempotent backfill and an auditable request ledger. Next.js, NestJS, PostgreSQL, D3." width="100%"></a>
-      <p align="center"><a href="https://kainan.site/portfolio/spacek/">Live demo</a> · <a href="https://kainan.site/projects/spacek">Case study</a> · <a href="https://github.com/KainanAugusto/SpaceK">Code</a></p>
+      <p align="center"><a href="https://kainan.site/portfolio/spacek/en">Live demo</a> · <a href="https://kainan.site/projects/spacek">Case study</a> · <a href="https://github.com/KainanAugusto/SpaceK">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://kainan.site/projects/filmetriks"><img src="./assets/projects/filmetriks.svg" alt="Filmetriks: movie discovery with Bayesian-corrected scores and explainable similarity. Next.js, NestJS, TypeScript, Zod." width="100%"></a>
