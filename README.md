@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://kainan.site"><b>Portfolio</b></a> ·
+  <a href="https://kainan.site/Kainan_Bradachi_Resume.pdf"><b>Résumé</b></a> ·
   <a href="https://www.linkedin.com/in/kainanbradachi/"><b>LinkedIn</b></a> ·
   <a href="mailto:kbradachi@gmail.com"><b>Email</b></a>
 </p>
@@ -20,17 +21,17 @@ I'm a **Full Stack Engineer** with 4+ years shipping production web platforms en
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KainanAugusto/cobrazap"><img src="./assets/projects/cobrazap.svg" alt="CobraZap: recurring billing with Pix and WhatsApp reminders. Quarkus on Java 21, PostgreSQL, Redis, idempotent charge engine and webhooks." width="100%"></a>
-      <p align="center"><a href="https://github.com/KainanAugusto/cobrazap">Code &amp; docs</a></p>
+      <p align="center"><a href="https://github.com/KainanAugusto/cobrazap">Code &amp; docs</a> · <a href="https://kainan.site/projects/cobrazap">Case study</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/KainanAugusto/price-flyers"><img src="./assets/projects/price-flyers.svg" alt="Price Flyers: extracts supermarket offers with a single multimodal Gemini call, Zod-validated output and human review before publishing. NestJS, Next.js." width="100%"></a>
-      <p align="center"><a href="https://github.com/KainanAugusto/price-flyers">Code &amp; architecture</a></p>
+      <p align="center"><a href="https://github.com/KainanAugusto/price-flyers">Code &amp; architecture</a> · <a href="https://kainan.site/projects/price-flyers">Case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KainanAugusto/lh-ai-fs"><img src="./assets/projects/bs-detector.svg" alt="BS Detector: multi-agent LLM pipeline with typed Pydantic contracts and a deterministic fallback. Python, FastAPI, OpenAI." width="100%"></a>
-      <p align="center"><a href="https://github.com/KainanAugusto/lh-ai-fs">Code &amp; architecture</a></p>
+      <p align="center"><a href="https://github.com/KainanAugusto/lh-ai-fs">Code, architecture &amp; evals</a> · <sub>recall 100%, hallucination 0%</sub></p>
     </td>
   </tr>
   <tr>
