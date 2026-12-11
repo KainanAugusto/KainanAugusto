@@ -9,7 +9,7 @@
   <a href="mailto:kbradachi@gmail.com"><b>Email</b></a>
 </p>
 
-I'm a **Full Stack Engineer** with 4+ years shipping production web platforms end to end: **Java/Quarkus** and **Node.js** backends, **React/Next.js** frontends, **PostgreSQL**, Docker and CI/CD. Today I build an in-house ERP and customer-facing apps for an internet service provider. Before that, I worked remotely with a U.S.-based team. I also ship my own products, one of them live in production, and build **LLM pipelines** that return typed, validated output instead of free text.
+I'm a **Full Stack Engineer** with 5+ years shipping production web platforms end to end: **Java/Quarkus** and **Node.js** backends, **React/Next.js** frontends, **PostgreSQL**, Docker and CI/CD. Today I build an in-house ERP and customer-facing apps for an internet service provider. Before that, I worked remotely with a U.S.-based team. I also ship my own products, one of them live in production, and build **LLM pipelines** that return typed, validated output instead of free text.
 
 ## Featured work
 
@@ -30,8 +30,8 @@ I'm a **Full Stack Engineer** with 4+ years shipping production web platforms en
       <p align="center"><a href="https://github.com/KainanAugusto/price-flyers">Code &amp; architecture</a> · <a href="https://kainan.site/projects/price-flyers">Case study</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KainanAugusto/lh-ai-fs"><img src="./assets/projects/bs-detector.svg" alt="BS Detector: multi-agent LLM pipeline with typed Pydantic contracts and a deterministic fallback. Python, FastAPI, OpenAI." width="100%"></a>
-      <p align="center"><a href="https://github.com/KainanAugusto/lh-ai-fs">Code, architecture &amp; evals</a> · <sub>recall 100%, hallucination 0%</sub></p>
+      <a href="https://kainan.site/projects/opschecklist"><img src="./assets/projects/opschecklist.svg" alt="OpsChecklist: offline-first PWA for operational checklists with photo evidence and idempotent sync. Next.js, NestJS, PostgreSQL, IndexedDB." width="100%"></a>
+      <p align="center"><a href="https://kainan.site/portfolio/opschecklist/">Live demo</a> · <a href="https://kainan.site/projects/opschecklist">Case study</a> · <a href="https://github.com/KainanAugusto/opschecklist">Code</a></p>
     </td>
   </tr>
   <tr>
@@ -46,14 +46,14 @@ I'm a **Full Stack Engineer** with 4+ years shipping production web platforms en
   </tr>
 </table>
 
-Also public: [**OpsChecklist**](https://github.com/KainanAugusto/opschecklist) (offline-first PWA with idempotent sync) and [**Tech Radar**](https://github.com/KainanAugusto/tech-radar) (open-source growth scoring, 147 tests). More demos on [kainan.site](https://kainan.site).
+Also public: [**Tech Radar**](https://github.com/KainanAugusto/tech-radar) (open-source growth scoring, 147 tests). More demos on [kainan.site](https://kainan.site).
 
 ## How I build
 
 - **Every number can be reproduced on paper.** Scores ship with their inputs and formula, and small samples are shrunk toward a prior so they can't win rankings by luck.
 - **Constraints should be visible, not hidden.** When an upstream API allows 15 requests an hour, the budget lives in a persisted ledger and is exposed in the API, not in an in-memory counter that resets on deploy.
 - **Absent data never renders as zero.** `null` hides; `0` asserts.
-- **LLMs return contracts, not prose.** Agents exchange typed objects, every claim is grounded in a quote, and a deterministic fallback covers model failures.
+- **LLMs return contracts, not prose.** Model output is validated against a shared Zod schema before anyone sees it, and the app keeps working in manual mode when the model is unavailable.
 - **A human approves what the model proposes.** Extracted prices are reviewed against the source before they are published.
 - **Retries must be safe.** Backfills resume at the same offset, and offline sync is idempotent, so running it twice changes nothing.
 - **Decisions are written down.** Architecture decision records (ADRs) note the trade-off and the metric that would make me revisit it.

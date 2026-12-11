@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 358" width="1280" height="358" role="img" aria-labelledby="t d">
 <title id="t">Tech stack</title>
-<desc id="d">Backend: Java, Quarkus, Spring Boot, Node.js, NestJS, Python, FastAPI, RabbitMQ; Frontend: TypeScript, React, Next.js, Vue.js, Tailwind CSS, React Native; Data &amp; Ops: PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions, GitLab CI; AI: OpenAI API, Gemini API, Multi-agent pipelines, Structured outputs, Claude Code; Testing: JUnit 5, Mockito, Testcontainers, Playwright</desc>
+<desc id="d">Backend: Java, Quarkus, Spring Boot, Node.js, NestJS, Python, FastAPI, RabbitMQ; Frontend: TypeScript, React, Next.js, Vue.js, Tailwind CSS, React Native; Data &amp; Ops: PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions, GitLab CI; AI: OpenAI API, Gemini API, Multimodal extraction, Structured outputs, Claude Code; Testing: JUnit 5, Mockito, Testcontainers, Playwright</desc>
 <style>
   .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}
   .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
@@ -98,7 +98,7 @@
   <text class="mono" x="428.0" y="242.4" font-size="15" fill="#cfe0da" text-anchor="middle">Gemini API</text>
 </g><g>
   <rect class="chip" x="500" y="220" width="220" height="34" rx="9" fill="#0e1714" stroke="#74e4c1" stroke-opacity=".28" style="animation:chipglow 6s ease-in-out 4.14s infinite"/>
-  <text class="mono" x="610.0" y="242.4" font-size="15" fill="#cfe0da" text-anchor="middle">Multi-agent pipelines</text>
+  <text class="mono" x="610.0" y="242.4" font-size="15" fill="#cfe0da" text-anchor="middle">Multimodal extraction</text>
 </g><g>
   <rect class="chip" x="732" y="220" width="193" height="34" rx="9" fill="#0e1714" stroke="#74e4c1" stroke-opacity=".28" style="animation:chipglow 6s ease-in-out 4.32s infinite"/>
   <text class="mono" x="828.5" y="242.4" font-size="15" fill="#cfe0da" text-anchor="middle">Structured outputs</text>

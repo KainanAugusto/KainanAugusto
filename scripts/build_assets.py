@@ -165,7 +165,7 @@ def stack():
         ("Backend", ["Java", "Quarkus", "Spring Boot", "Node.js", "NestJS", "Python", "FastAPI", "RabbitMQ"]),
         ("Frontend", ["TypeScript", "React", "Next.js", "Vue.js", "Tailwind CSS", "React Native"]),
         ("Data & Ops", ["PostgreSQL", "MongoDB", "Redis", "Docker", "AWS", "GitHub Actions", "GitLab CI"]),
-        ("AI", ["OpenAI API", "Gemini API", "Multi-agent pipelines", "Structured outputs", "Claude Code"]),
+        ("AI", ["OpenAI API", "Gemini API", "Multimodal extraction", "Structured outputs", "Claude Code"]),
         ("Testing", ["JUnit 5", "Mockito", "Testcontainers", "Playwright"]),
     ]
     row_h = 62
@@ -259,10 +259,6 @@ PROJECTS = [
      ["Movie discovery where every score shows", "its full calculation, open on screen."],
      ["Bayesian-corrected quality and explainable", "similarity: a 94% match comes with the why."],
      ["Next.js", "NestJS", "TypeScript", "Zod"], motif_bars),
-    ("bs-detector", "AI · LLM PIPELINE", "BS Detector",
-     ["Multi-agent LLM pipeline that flags miscited", "authority and contradictions in a legal brief."],
-     ["5 agents with typed Pydantic contracts, quote-", "grounded flags and a deterministic fallback."],
-     ["Python", "FastAPI", "OpenAI", "Pydantic"], motif_pipeline),
     ("opschecklist", "PRODUCT · OFFLINE-FIRST", "OpsChecklist",
      ["Digital operational checklists for shifts", "that still run on paper today."],
      ["Offline-first PWA: IndexedDB queue with", "idempotent sync, no duplicates on retry."],
