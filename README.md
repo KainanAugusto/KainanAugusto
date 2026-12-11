@@ -60,7 +60,7 @@ Also public: [**Tech Radar**](https://github.com/KainanAugusto/tech-radar) (open
 
 ## Stack
 
-<img src="./assets/stack.svg" alt="Backend: Java, Quarkus, Spring Boot, Node.js, NestJS, Python, FastAPI, RabbitMQ. Frontend: TypeScript, React, Next.js, Vue.js, Tailwind CSS, React Native. Data and Ops: PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions, GitLab CI. AI: OpenAI API, Gemini API, multi-agent pipelines, structured outputs, Claude Code. Testing: JUnit 5, Mockito, Testcontainers, Playwright." width="100%">
+<img src="./assets/stack.svg" alt="Backend: Java, Quarkus, Spring Boot, Node.js, NestJS, Python, FastAPI, RabbitMQ. Frontend: TypeScript, React, Next.js, Vue.js, Tailwind CSS, React Native. Data and Ops: PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions, GitLab CI. AI: OpenAI API, Gemini API, multimodal extraction, structured outputs, Claude Code. Testing: JUnit 5, Mockito, Testcontainers, Playwright." width="100%">
 
 <a href="https://kainan.site"><img src="./assets/footer.svg" alt="kainan.site — let's build something" width="100%"></a>
 
